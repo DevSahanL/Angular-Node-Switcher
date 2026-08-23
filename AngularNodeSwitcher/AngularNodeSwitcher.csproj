@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>AngularNodeSwitcher</AssemblyName>
+    <RootNamespace>AngularNodeSwitcher</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.0</Version>
+    <Product>Angular / Node Switcher</Product>
+  </PropertyGroup>
+
+  <!-- No PackageReference on purpose: everything used is in-box for net8.0-windows,
+       so this builds behind a corporate proxy with no NuGet access. -->
+
+</Project>

@@ -1,0 +1,27 @@
+# .NET build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+*.DotSettings.user
+
+# Packaged output produced by build.ps1
+/release/
+/AngularNodeSwitcher-*-win-x64/
+/AngularNodeSwitcher-*-win-x64.zip
+*.zip
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
